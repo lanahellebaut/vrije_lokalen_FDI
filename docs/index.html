@@ -43,7 +43,7 @@
 <body>
 <main>
   <h1>Vrije lokalen – Campus Merelbeke</h1>
-  <p class="meta">Laatst bijgewerkt: zaterdag 28 november om 22u49</p>
+  <p class="meta">Laatst bijgewerkt: zondag 29 november om 04u06</p>
   <p class="meta">Groen = vrij om te studeren. Grijs = bezet. Gearceerd = gebouw gesloten. Last-minute boekingen kunnen nog wijzigen tot de volgende update.</p>
 
   <div id="verouderd" hidden style="background:#fdecea;border:1px solid #e0a39c;color:#8a1c12;border-radius:8px;padding:10px 14px;margin-top:16px">
@@ -51,7 +51,7 @@
   </div>
   <script>
     (function () {
-      var bouw = "2026-11-28", nu = new Date();
+      var bouw = "2026-11-29", nu = new Date();
       var vandaag = nu.getFullYear() + "-" + String(nu.getMonth() + 1).padStart(2, "0") + "-" + String(nu.getDate()).padStart(2, "0");
       var werkdag = nu.getDay() >= 1 && nu.getDay() <= 5;
       if (werkdag && nu.getHours() >= 9 && bouw < vandaag) document.getElementById("verouderd").hidden = false;
